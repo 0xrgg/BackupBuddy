@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LiteBus" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Commands" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Commands.Abstractions" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Commands.Extensions.Microsoft.DependencyInjection" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Events" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Events.Abstractions" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Events.Extensions.Microsoft.DependencyInjection" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Queries" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Queries.Abstractions" Version="5.0.0" />
+    <PackageReference Include="LiteBus.Queries.Extensions.Microsoft.DependencyInjection" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.21" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.21" />
+  </ItemGroup>
+
+</Project>
